@@ -3,6 +3,5 @@
 2. Clone the repository.
 
 # REST APIs
-Creating all APIs with OpenAPI 3.0 Specification.
-Using NSwagStudio to generate or update the controllers:
-https://github.com/RicoSuter/NSwag/wiki/NSwagStudio
+All Controllers written manually.
+Using Swagger to show API Specification and generate OpenAPI 3.0 Specification (for testing).
